@@ -31,7 +31,7 @@ let FoodMenu=()=>{
           Food Menu
         </h1>
         <h2 className="mt-2 text-lg md:text-2xl text-white text-center">
-          Fresh ingredients, authentic recipes aur lajaeab taste — kyunki aap deserve karte ho best!
+          Fresh ingredients, authentic recipes aur lajwab taste — kyunki aap deserve karte ho best!
         </h2>
       </div>
 
